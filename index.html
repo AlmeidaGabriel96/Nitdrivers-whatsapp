@@ -1,0 +1,31 @@
+<body style="
+margin:0;
+display:flex;
+align-items:center;
+justify-content:center;
+height:100vh;
+font-family:Arial;
+background:#111;
+color:#fff;
+text-align:center;
+">
+
+  <div>
+    <img src="carro.png" alt="Corrida Particular"
+         style="width:120px;margin-bottom:20px;">
+    <h2>Conectando você a um motorista disponível 🚖</h2>
+    <p>Aguarde alguns segundos...</p>
+  </div>
+
+  <script>
+    const motoristas = [
+      "https://wa.me/55SEUNUMERO1?text=Olá!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20uma%20corrida.",
+      "https://wa.me/55SEUNUMERO2?text=Olá!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20uma%20corrida.",
+      "https://wa.me/55SEUNUMERO3?text=Olá!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20uma%20corrida."
+    ];
+
+    const sorteado = motoristas[Math.floor(Math.random() * motoristas.length)];
+    setTimeout(() => window.location.href = sorteado, 1500);
+  </script>
+
+</body>
